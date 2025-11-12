@@ -1,2 +1,4 @@
 data/
 _MACOSX/
+**/data/
+**/_MACOSX/
