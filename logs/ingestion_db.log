@@ -1,0 +1,11 @@
+2025-09-26 23:03:10,664 - INFO - Ingesting begin_inventory.csv to database
+2025-09-26 23:03:14,245 - INFO - Ingesting end_inventory.csv to database
+2025-09-26 23:03:27,362 - INFO - Ingesting purchases.csv to database
+2025-09-26 23:04:25,852 - INFO - Ingesting purchase_prices.csv to database
+2025-09-26 23:05:53,657 - INFO - Ingesting begin_inventory.csv to database
+2025-09-26 23:05:56,911 - INFO - Ingesting end_inventory.csv to database
+2025-09-26 23:06:07,132 - INFO - Ingesting purchases.csv to database
+2025-09-26 23:07:09,111 - INFO - Ingesting purchase_prices.csv to database
+2025-09-26 23:07:48,545 - INFO - Ingesting sales.csv to database
+2025-09-26 23:17:42,869 - INFO - Ingesting vendor_invoice.csv to database
+2025-09-26 23:17:43,103 - INFO - Total time taken to ingest data is 11.830829246838887 minutes
