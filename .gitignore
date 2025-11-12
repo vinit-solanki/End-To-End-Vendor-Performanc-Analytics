@@ -1,4 +1,5 @@
+vendor_performance.db
 data/
-_MACOSX/
 **/data/
+_MACOSX/
 **/_MACOSX/
